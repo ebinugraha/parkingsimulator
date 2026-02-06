@@ -107,3 +107,4 @@ GET /api/parking
 ```
 
 Endpoint ini mendemonstrasikan semua 9 design pattern dengan contoh output.
+# parkingsimulator
